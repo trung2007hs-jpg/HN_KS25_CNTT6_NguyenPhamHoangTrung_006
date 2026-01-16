@@ -1,0 +1,124 @@
+* {}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #edf1f2;
+}
+
+.header {
+    text-align: center;
+    background-color: #2e8c57;
+    color: white;
+    margin: -10px;
+}
+
+.header nav a {
+    text-decoration: none;
+    color: white;
+    margin: 0px 15px;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    padding: 20px 0;
+    margin: 0;
+}
+
+.title {
+    color: #2e8c57;
+}
+
+.img-background {
+    background-image: url(anh/banner.jpg);
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: -100px;
+    height: 300px;
+}
+
+.box {
+    background-color: #455c64;
+    width: 1000px;
+    height: 141px;
+    text-align: center;
+    color: white;
+}
+
+.img-background .box {
+    margin-top: 100px;
+}
+
+.Gioithieu {
+    margin: 20px 256px;
+    background-color: white;
+    padding: 20px;
+    width: 1000px;
+}
+
+.tour {
+    margin: 20px 256px;
+    background-color: white;
+    padding: 20px;
+    width: 1000px; 
+}
+
+.tour2 {
+    text-align: center;
+}
+
+.price {
+    margin: 20px 256px;
+    width: 1000px;
+    padding: 20px;
+    background-color: white;
+}
+
+table {
+    width: 100%;
+}
+
+th {
+    background-color: #dff0ea;
+}
+
+td {
+    text-align: center;
+}
+
+.book {
+    width: 1000px;
+    background-color: white;
+    padding: 20px;
+    margin: 20px 256px;
+}
+
+input {
+    width: 958px;
+    margin: 10px;
+    height: 35px;
+}
+
+button {
+    transition: all 0.3s ease;
+    width: 958px;
+    height: 35px;
+    margin: 10px;
+    color: white;
+    background-color: #2e8c57;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 4px 4px 8px gray;
+}
+
+footer {
+    text-align: center;
+    background-color: #2e8c57;
+    color: white;
+    margin: -10px;
+    padding: 5px;
+}
